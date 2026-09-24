@@ -1,4 +1,4 @@
-## 📁 Структура репозитория
+## Структура репозитория
 
 - [blockchain/](https://github.com/LastChanse/blockchain/tree/system-design)
   - [LLM_history/](https://github.com/LastChanse/blockchain/tree/system-design/LLM_history) (история общения с ИИ)
